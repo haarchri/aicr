@@ -134,7 +134,7 @@ backup:
   enabled: false
   image:
     repository: docker.io/percona/percona-backup-mongodb
-    tag: "2.15.0@sha256:12dcba7f1b55e00eb1b49dac51427d942c221b826d621d6bfad926a9d959a7c5"
+    tag: "2.17.1@sha256:4ca3b7d67106a2a90cef6b697d8da6b7154c0fdebd2641b2ec57e6db5e0450d9"
 logcollector:
   enabled: false
   image:
